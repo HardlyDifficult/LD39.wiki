@@ -1,6 +1,6 @@
 If you contribute in any way, please [fill out this form](https://goo.gl/forms/Lz5Qnq6W0QM0qof62) so we can include you in credits.
 
-** Anyone can help **
+Anyone can help!
 
 To learn more about the game jam, see https://ldjam.com/  We would love your help. Looking for artists, musicians, gamers, coders, etc.  See our [Trello todo list](https://trello.com/b/S0ncR8nO/ld39).
 
