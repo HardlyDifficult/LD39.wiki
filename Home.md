@@ -2,10 +2,15 @@ If you contribute in any way, please [fill out this form](https://goo.gl/forms/L
 
 To learn more about the game jam, see https://ldjam.com/  We would love your help. Looking for artists, musicians, gamers, coders, etc.  See our [Trello todo list](https://trello.com/b/S0ncR8nO/ld39).
 
+The latest [test build](hardlydifficult.com/LD39/index.html).
+
+This project and all submissions are open source, licensed under MIT. See license.txt for detail.  We would like to use all original content, where possible.  Please don't submit any content which is copyright protected or licensed.  If you got something from a 3rd party, please include a link so we can confirm terms.
+
 We are:
  - Using Unity 2017.1.0f3
  - Using C# 4 (not using the updated .NET due to recent issues or a library due to complexity).
  - Making a 2D game.
+
 
 
 
