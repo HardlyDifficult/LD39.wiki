@@ -12,7 +12,7 @@ We are:
 
 ## How to contribute 
 
-The latest [test build](hardlydifficult.com/LD39/index.html).
+The latest [test build](http://wwwhardlydifficult.com/LD39/index.html).
 
 This project and all submissions are open source, licensed under MIT. See license.txt for detail.  We would like to use all original content, where possible.  Please don't submit any content which is copyright protected or licensed.  If you got something from a 3rd party, please include a link so we can confirm terms.
 
